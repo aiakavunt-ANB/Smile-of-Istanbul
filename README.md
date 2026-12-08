@@ -163,34 +163,46 @@ esa bir marta o'lchanadi. O'lchangan natija: ~60 FPS, uzun kadr yo'q.
 
 ## Oldin va keyin (karusel)
 
-Fayllar: `assets/js/cases.js` + `assets/img/case-*.svg`.
+Fayllar: `assets/js/cases.js` + `assets/img/case-*.jpg`.
 Joyi: hero va statistikadan keyin, **onlayn testdan oldin**.
 
-4 ta karta: oqartirish, plomba, implantatsiya, vinir/koronka. Har bir kartada
-chap tomonda “oldin”, o‘ng tomonda “keyin” holati va o‘rtada oltin ajratgich.
+4 ta karta, har biri 1000×750 (4:3) JPG:
+
+| Karta | Rasm | Yorliq |
+|---|---|---|
+| Tishni oqartirish | `case-whitening.jpg` | **Oldin + Keyin** (faqat shu kartada) |
+| Plomba | `case-filling.jpg` | Davolash |
+| Implantatsiya | `case-implant.jpg` | Implant |
+| Diagnostika | `case-xray.jpg` | Diagnostika |
 
 - Scroll **snap** bilan: barmoq bilan surganda karta aniq markazga tushadi.
 - Markazdagi karta to‘liq ko‘rinadi, yon kartalar kichrayib xiralashadi.
 - Strelkalar va nuqtalar — pastdagi tugmalar qatorida; nomi avtomatik yangilanadi.
+- Rasm ustida pastdan yuqoriga qorayuvchi `::after` qatlam bor — oltin yorliq
+  istalgan fotosurat ustida o‘qiladi.
 - Faol karta **geometriya bo‘yicha** aniqlanadi (`scrollLeft` emas), shuning uchun
-  arabcha RTL rejimida ham alohida kod kerak emas; rasm RTL da ko‘zgu qilinadi,
-  “oldin” o‘ng tomonga o‘tadi.
+  arabcha RTL rejimida ham alohida kod kerak emas.
+- RTL da **faqat** oqartirish rasmi ko‘zgu qilinadi (`img.flip-rtl`), chunki
+  unda “oldin” va “keyin” tomonlari bor va ular yorliqlar bilan birga
+  almashishi kerak. Qolgan klinik fotosuratlar hech qachon ko‘zgu qilinmaydi.
 
 ### ⚠️ Rasmlarni almashtirish
 
-Hozirgi rasmlar — **qo‘lda chizilgan SVG illyustratsiya**, haqiqiy bemor suratlari
-emas, va kartada bu haqda ogohlantirish yozuvi bor (`case.note`).
+Hozirgi 4 ta rasm siz yuborgan fayllardan tayyorlangan: bir xil 4:3 nisbatga
+kesilgan, 1000×750 ga keltirilgan va unsharp mask bilan tiniqlashtirilgan
+(skript: WIC decode + System.Drawing). Ular **namuna/stok** suratlar, shu
+klinikaning bemorlari emas — karusel ostida shu haqda qisqa eslatma bor
+(`case.note`). Litsenziyasini tekshiring yoki o‘z suratlaringizga almashtiring.
 
-Haqiqiy “before/after” suratlarini qo‘yishdan oldin:
+Haqiqiy bemor suratlarini qo‘yishdan oldin:
 
 1. Bemordan **yozma rozilik** oling (Turkiya va Yevropada bu majburiy).
 2. Yuzni to‘liq ko‘rsatmang — faqat tish sohasi.
 3. Turkiyada tibbiy reklamada “before/after” ko‘rsatishga cheklov bor —
    avval huquqshunos bilan maslahatlashing.
 
-Almashtirish oson: `assets/img/case-*.svg` o‘rniga `.jpg` qo‘ying va
-`index.html` dagi `<img src="...">` ni yangilang. Karta `800x520` (≈3:2)
-nisbatini kutadi.
+Almashtirish oson: `assets/img/case-*.jpg` faylini bir xil nom bilan ustiga
+yozing. Karta **4:3** nisbatini kutadi (tavsiya: 1000×750 yoki kattaroq).
 
 ## Onlayn test (15 savol)
 
