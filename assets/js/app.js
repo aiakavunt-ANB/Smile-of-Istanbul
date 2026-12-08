@@ -47,7 +47,7 @@
     }
     if (labelEl) labelEl.textContent = meta.label;
 
-    $$('#langDropdown button').forEach(function (b) {
+    $$('#langDropdown button, .lang-opt').forEach(function (b) {
       b.classList.toggle('active', b.getAttribute('data-lang') === lang);
     });
 
@@ -99,15 +99,17 @@
     if (switcher) switcher.classList.remove('open');
   });
 
-  /* ---------- init language ---------- */
+  /* ---------- init language ----------
+     The picker greets every visit, not only the first one: a saved choice
+     just pre-selects a card, it no longer hides the window. */
   var saved = store(STORE_KEY);
   if (saved && window.I18N[saved]) {
     applyLang(saved);
   } else {
     var browser = (navigator.language || 'ru').slice(0, 2).toLowerCase();
     applyLang(window.I18N[browser] ? browser : DEFAULT_LANG);
-    setTimeout(openModal, 350);
   }
+  setTimeout(openModal, 350);
 
   /* =======================================================
      2. HEADER / NAV

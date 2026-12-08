@@ -59,13 +59,19 @@
 }
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}
+html{
+  scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%;
+  /* no sideways drag on touch screens; clip (where supported) keeps this from
+     turning <html> into a scroll container */
+  max-width:100%;overflow-x:hidden;overflow-x:clip;
+}
 body{
   font-family:var(--font);
   color:var(--tx);
   background:var(--navy-900);
-  min-height:100vh;
-  overflow-x:hidden;
+  min-height:100svh;
+  max-width:100%;
+  overflow-x:hidden;overflow-x:clip;
   line-height:1.6;
   -webkit-font-smoothing:antialiased;
 }
@@ -235,6 +241,8 @@ ul{list-style:none}
   transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s,background .3s;
 }
 .lang-opt:hover{transform:translateY(-6px);border-color:var(--gold-stroke);background:rgba(212,168,95,.09);box-shadow:var(--shadow-m)}
+/* the language used last time is pre-marked, so one tap continues */
+.lang-opt.active{border-color:var(--gold-400);background:rgba(212,168,95,.12)}
 .lang-name{font-weight:800;font-size:16px;color:var(--tx)}
 .lang-native{font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--tx-dim);font-weight:600}
 .lang-hint{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--tx-mute);font-weight:600}
@@ -245,7 +253,8 @@ ul{list-style:none}
 .lang-opt .flag{width:46px;height:30.6px;border-radius:7px;margin-bottom:6px}
 
 /* ============ HEADER ============ */
-.header{position:fixed;top:0;left:0;right:0;z-index:100;padding:18px 0;transition:all .4s var(--ease)}
+.header{position:fixed;top:0;left:0;right:0;z-index:100;padding:18px 0;
+  transition:padding .4s var(--ease),background .4s var(--ease),border-color .4s var(--ease)}
 .header.scrolled{
   padding:11px 0;
   background:rgba(4,16,31,.82);
@@ -774,7 +783,28 @@ html[dir="rtl"] .logo-text{align-items:flex-start}
   .about-grid{grid-template-columns:1fr;gap:34px}
   .loc-grid{grid-template-columns:1fr}
   .section{padding:70px 0}
+
+  /* ---- TOUCH SCREENS: nothing drifts, bobs or slides ----
+     Blocks sit where they are from the first paint (no slide-in), the hint
+     rings and the pin stay still, and the header keeps one height so the logo
+     does not jump while you scroll. Hints stay VISIBLE — only motion stops. */
+  .reveal,.reveal.in{opacity:1;transform:none;transition:none}
+  .finger,.pin,.live-dot,.lang-logo-mark{animation:none}
+  .tap-ring{animation:none;opacity:.5}
+  .acc-item:not(.open) .acc-ico::after{animation:none;opacity:.6}
+  .ripple{animation:none;transform:scale(1.15);opacity:.3}
+  .wa-pulse{animation:none;opacity:.45}
+  .header,.header.scrolled{padding:12px 0}
 }
+
+/* The fixed backdrop must not resize when a phone hides its address bar —
+   that rescales the gradient and reads as the whole page shifting. */
+@supports (height:100lvh){
+  @media (max-width:980px){
+    .bg-scene{bottom:auto;height:100lvh}
+  }
+}
+
 @media (max-width:640px){
   .container{width:min(100% - 28px,var(--container))}
   .header-actions{gap:7px}

@@ -30,9 +30,10 @@ Keyin brauzerda: http://localhost:5173
 
 ## Bo'limlar
 
-1. **Til tanlash oynasi** — birinchi kirganda chiqadi (RU / TR / AR / UZ, bayroqlari bilan).
-   Tanlov `localStorage`da saqlanadi; keyingi safar chiqmaydi.
-   Istalgan vaqtda header'dagi til tugmasidan o'zgartirish mumkin.
+1. **Til tanlash oynasi** — sayt har ochilganda chiqadi (RU / TR / AR / UZ, bayroqlari bilan).
+   Oxirgi tanlov `localStorage`da saqlanadi va oynada oltin ramka bilan belgilab
+   turiladi — bir bosishda davom etiladi.
+   Istalgan vaqtda header'dagi til tugmasidan ham almashtirish mumkin.
 2. **Hero** — namuna maketning aynan o'zi: butun banner rasm sifatida fonda
    (`hero-bg.jpg`), ustida esa haqiqiy HTML matn (kicker, sarlavha, slogan,
    oltin tugma, 4 ta ustunlik). Animatsiya yo'q.
@@ -131,6 +132,19 @@ Yangi ikonka qo'shish: `<symbol id="ic-xxx" viewBox="0 0 24 24">` yarating
 ```html
 <span class="ico-tile"><svg viewBox="0 0 24 24"><use href="#ic-xxx"/></svg></span>
 ```
+
+## Mobil barqarorlik
+
+980px va undan tor ekranlarda sahifa **butunlay qimirlamaydi**:
+
+- `.reveal` slayd-animatsiyasi o'chiriladi — bloklar birinchi chizilishdayoq joyida turadi;
+- barmoq ikonkasi, xarita nishoni, pulsatsiyalovchi halqalar — hammasi statik
+  (halqalar **ko‘rinib turadi**, faqat harakat to’xtatilgan, shuning uchun
+  bosiladigan joy baribir bilinadi);
+- header scroll paytida balandligini o‘zgartirmaydi — logo sakramaydi;
+- `html` va `body` da `overflow-x: clip` — yon tomonga suring bo‘lmaydi;
+- fon qatlami `100lvh` — telefon manzil paneli yashirilganda gradient
+  qayta o‘lchamlanmaydi.
 
 ## Scroll silliqligi
 
