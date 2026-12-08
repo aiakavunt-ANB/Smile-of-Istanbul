@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smile of Istanbul — Premium Dental Clinic</title>
+<meta name="description" content="Smile of Istanbul — premium stomatologiya klinikasi. Implantatsiya, vinirlar, oqartirish, bolalar stomatologiyasi. 10:00–20:00.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦷</text></svg>">
+</head>
+<body>
+
+<!-- ================= BACKGROUND GLASS SCENE ================= -->
+<div class="bg-scene" aria-hidden="true">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <div class="glass-plate plate-1"></div>
+  <div class="glass-plate plate-2"></div>
+  <div class="glass-plate plate-3"></div>
+</div>
+
+<!-- ================= LANGUAGE MODAL ================= -->
+<div class="lang-modal" id="langModal" role="dialog" aria-modal="true" aria-label="Choose language">
+  <div class="lang-card">
+    <div class="lang-logo">
+      <img class="lang-logo-mark" src="assets/img/logo-tooth.png" alt="" width="256" height="238" loading="eager" decoding="async">
+      <h2>Smile of Istanbul</h2>
+      <p class="lang-sub">Выберите язык · Dilinizi seçin<br>اختر لغتك · Tilni tanlang</p>
+    </div>
+    <div class="lang-grid">
+      <button class="lang-opt" data-lang="ru">
+        <svg class="flag" viewBox="0 0 24 16"><use href="#fl-ru"/></svg>
+        <span class="lang-name">Русский</span>
+        <span class="lang-native">Russian</span>
+        <span class="tap-ring"></span>
+      </button>
+      <button class="lang-opt" data-lang="tr">
+        <svg class="flag" viewBox="0 0 24 16"><use href="#fl-tr"/></svg>
+        <span class="lang-name">Türkçe</span>
+        <span class="lang-native">Turkish</span>
+        <span class="tap-ring"></span>
+      </button>
+      <button class="lang-opt" data-lang="ar">
+        <svg class="flag" viewBox="0 0 24 16"><use href="#fl-ar"/></svg>
+        <span class="lang-name">العربية</span>
+        <span class="lang-native">Arabic</span>
+        <span class="tap-ring"></span>
+      </button>
+      <button class="lang-opt" data-lang="uz">
+        <svg class="flag" viewBox="0 0 24 16"><use href="#fl-uz"/></svg>
+        <span class="lang-name">O‘zbekcha</span>
+        <span class="lang-native">Uzbek</span>
+        <span class="tap-ring"></span>
+      </button>
+    </div>
+    <p class="lang-hint"><svg class="finger" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-tap"/></svg> <span>Tap a card to continue</span></p>
+  </div>
+</div>
+
+<!-- ================= HEADER ================= -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="#hero" class="logo">
+      <span class="logo-icon">
+        <img src="assets/img/logo-tooth.png" alt="" width="256" height="238" loading="eager" decoding="async">
+      </span>
+      <span class="logo-rule"></span>
+      <span class="logo-text"><em>Smile of</em><b>Istanbul</b></span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#quiz" data-i18n="nav.quiz">Тест</a>
+      <a href="#about" data-i18n="nav.about">О клинике</a>
+      <a href="#services" data-i18n="nav.services">Услуги</a>
+      <a href="#process" data-i18n="nav.process">Технологии</a>
+      <a href="#prices" data-i18n="nav.prices">Цены</a>
+      <a href="#why" data-i18n="nav.why">Почему мы</a>
+      <a href="#locations" data-i18n="nav.locations">Адреса</a>
+      <a href="#contact" data-i18n="nav.contact">Контакты</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" id="langSwitch">
+        <button class="lang-current btn-glass" id="langCurrent" aria-haspopup="true" aria-expanded="false">
+          <svg class="flag" viewBox="0 0 24 16"><use href="#fl-ru" id="currentFlagUse"/></svg>
+          <span id="currentLangLabel">RU</span>
+          <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+          <span class="tap-ring"></span>
+        </button>
+        <div class="lang-dropdown" id="langDropdown">
+          <button data-lang="ru"><svg class="flag" viewBox="0 0 24 16"><use href="#fl-ru"/></svg> Русский</button>
+          <button data-lang="tr"><svg class="flag" viewBox="0 0 24 16"><use href="#fl-tr"/></svg> Türkçe</button>
+          <button data-lang="ar"><svg class="flag" viewBox="0 0 24 16"><use href="#fl-ar"/></svg> العربية</button>
+          <button data-lang="uz"><svg class="flag" viewBox="0 0 24 16"><use href="#fl-uz"/></svg> O‘zbekcha</button>
+        </div>
+      </div>
+
+      <a class="btn btn-ghost btn-sm book-link" href="https://wa.me/4917628514554" target="_blank" rel="noopener">
+        <svg class="ico-cal" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+        <span data-i18n="cta.bookAppt">Записаться</span>
+        <span class="tap-ring"></span>
+      </a>
+
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy reveal">
+      <span class="kicker">
+        <i class="k-line"></i>
+        <span data-i18n="hero.kicker">ПРЕМИАЛЬНАЯ СТОМАТОЛОГИЯ</span>
+        <i class="k-line"></i>
+      </span>
+
+      <h1 class="hero-title">
+        <span class="t-white">Smile of</span><br>
+        <span class="t-gold">Istanbul</span>
+      </h1>
+
+      <p class="hero-tag">
+        <span class="tg-1" data-i18n="hero.tag1">Здоровые зубы.</span>
+        <span class="tg-2" data-i18n="hero.tag2">Уверенная улыбка.</span><br>
+        <span class="tg-3" data-i18n="hero.tag3">Яркий вы.</span>
+      </p>
+
+      <div class="hero-actions">
+        <a href="https://wa.me/4917628514554" target="_blank" rel="noopener" class="btn btn-primary btn-lg">
+          <span data-i18n="cta.bookAppt">Записаться</span>
+          <svg class="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          <span class="tap-ring"></span>
+        </a>
+      </div>
+
+      <ul class="hero-feats">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-diamond"/></svg>
+          <span data-i18n="feat.f1">Премиум качество</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-shield"/></svg>
+          <span data-i18n="feat.f2">Опытные врачи</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-scan"/></svg>
+          <span data-i18n="feat.f3">Современные технологии</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-heart"/></svg>
+          <span data-i18n="feat.f4">Индивидуальный подход</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- HERO TOOTH (static image) -->
+    <div class="hero-visual reveal">
+      <div class="tooth-stage">
+        <div class="stage-glow"></div>
+        <figure class="tooth-photo">
+          <img src="assets/img/hero-tooth.png" alt="Smile of Istanbul — 3D tish" width="680" height="700" loading="eager" decoding="async" fetchpriority="high">
+        </figure>
+        <div class="floor-light"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATS ================= -->
+<section class="stats-section">
+  <div class="container">
+    <div class="stats-bar reveal">
+      <div class="stat"><strong dir="ltr">12K+</strong><span data-i18n="stats.s1">Пациентов</span></div>
+      <div class="stat"><strong dir="ltr">15+</strong><span data-i18n="stats.s2">Лет опыта</span></div>
+      <div class="stat"><strong dir="ltr">2</strong><span data-i18n="stats.s3">Филиала</span></div>
+      <div class="stat"><strong dir="ltr">4.9★</strong><span data-i18n="stats.s4">Рейтинг Google</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ONLINE TEST ================= -->
+<section class="section quiz-section" id="quiz">
+  <div class="container">
+    <div class="sec-head quiz-head reveal">
+      <span class="sec-label"></span>
+      <h2 class="sec-title"><span class="q-t1"></span> <span class="grad q-t2"></span></h2>
+    </div>
+    <div class="glass-card quiz-card reveal" id="quizBody"></div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal">
+        <span class="sec-label">/ 01 <span data-i18n="about.label">О КЛИНИКЕ</span></span>
+        <h2 class="sec-title"><span data-i18n="about.title1">Клиника, где</span> <span class="grad" data-i18n="about.title2">доверяют улыбке</span></h2>
+        <p class="sec-text" data-i18n="about.text">Smile of Istanbul — это команда специалистов, стерильность европейского уровня и цифровая диагностика. Мы работаем честно: вы заранее знаете план лечения и точную стоимость, без скрытых платежей.</p>
+        <ul class="check-list">
+          <li><span class="chk">✓</span><span data-i18n="about.li1">Прозрачные цены — всё указано на сайте</span></li>
+          <li><span class="chk">✓</span><span data-i18n="about.li2">Стерилизация и одноразовые материалы</span></li>
+          <li><span class="chk">✓</span><span data-i18n="about.li3">Цифровой рентген и 3D-диагностика</span></li>
+          <li><span class="chk">✓</span><span data-i18n="about.li4">Консультация на вашем родном языке</span></li>
+        </ul>
+        <a href="https://wa.me/4917628514554" target="_blank" rel="noopener" class="btn btn-primary">
+          <span data-i18n="cta.consult">Бесплатная консультация</span>
+          <svg class="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          <span class="tap-ring"></span>
+        </a>
+      </div>
+
+      <div class="about-cards reveal">
+        <div class="glass-card mini"><span class="mc-ico ico-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-implant"/></svg></span><h4 data-i18n="about.k1t">Имплантация</h4><p data-i18n="about.k1s">Bego · Straumann · Osstem</p></div>
+        <div class="glass-card mini"><span class="mc-ico ico-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-crown"/></svg></span><h4 data-i18n="about.k2t">Виниры E-max</h4><p data-i18n="about.k2s">Голливудская улыбка</p></div>
+        <div class="glass-card mini"><span class="mc-ico ico-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-kid"/></svg></span><h4 data-i18n="about.k3t">Детский приём</h4><p data-i18n="about.k3s">Без страха и слёз</p></div>
+        <div class="glass-card mini"><span class="mc-ico ico-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-bolt"/></svg></span><h4 data-i18n="about.k4t">Быстро</h4><p data-i18n="about.k4s">Лечение за 1 визит</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-label">/ 02 <span data-i18n="serv.label">УСЛУГИ</span></span>
+      <h2 class="sec-title"><span data-i18n="serv.title1">Полный спектр</span> <span class="grad" data-i18n="serv.title2">стоматологии</span></h2>
+      <p class="sec-text center" data-i18n="serv.text">От профессиональной гигиены до сложной имплантации — всё в одном месте.</p>
+    </div>
+
+    <div class="serv-grid">
+      <article class="glass-card serv reveal"><span class="s-ico ico-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-brush"/></svg></span><h3 data-i18n="serv.s1t">Гигиена и чистка</h3><p data-i18n="serv.s1s">Ультразвук, Air Flow, полировка и фторирование эмали.</p><span class="s-price">3200 ₺ <small>(65$)</small></span></article>
+      <article class="glass-card serv reveal"><span class="s-ico ico-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-shine"/></svg></span><h3 data-i18n="serv.s2t">Отбеливание</h3><p data-i18n="serv.s2s">Безопасное осветление до 6 тонов за один визит.</p><span class="s-price">6900 ₺ <small>(140$)</small></span></article>
+      <article class="glass-card serv reveal"><span class="s-ico ico-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-canal"/></svg></span><h3 data-i18n="serv.s3t">Лечение каналов</h3><p data-i18n="serv.s3s">Эндодонтия под микроскопом, от 1 до 5 каналов.</p><span class="s-price">2700 ₺ <small>(55$)</small></span></article>
+      <article class="glass-card serv reveal"><span class="s-ico ico-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-crown"/></svg></span><h3 data-i18n="serv.s4t">Виниры и коронки</h3><p data-i18n="serv.s4s">Цирконий и E-max — эстетика без компромиссов.</p><span class="s-price">11400 ₺ <small>(230$)</small></span></article>
+      <article class="glass-card serv reveal"><span class="s-ico ico-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-implant"/></svg></span><h3 data-i18n="serv.s5t">Имплантация</h3><p data-i18n="serv.s5s">Премиум-системы Bego, Straumann, Osstem, Hiossen.</p><span class="s-price"><small data-i18n="serv.from">от</small> 450$</span></article>
+      <article class="glass-card serv reveal"><span class="s-ico ico-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-kid"/></svg></span><h3 data-i18n="serv.s6t">Детская стоматология</h3><p data-i18n="serv.s6s">Герметизация, фторирование, лечение молочных зубов.</p><span class="s-price">1400 ₺ <small>(30$)</small></span></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS / TECHNOLOGY ================= -->
+<section class="section" id="process">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-label">/ 03 <span data-i18n="proc.label">ТЕХНОЛОГИИ</span></span>
+      <h2 class="sec-title"><span data-i18n="proc.title1">Цифровой путь</span> <span class="grad" data-i18n="proc.title2">вашей улыбки</span></h2>
+      <p class="sec-text center" data-i18n="proc.text">Четыре точных этапа — от сканирования до готовой реставрации, которая садится идеально.</p>
+    </div>
+
+    <div class="proc-grid">
+      <article class="proc-card reveal">
+        <div class="proc-media">
+          <img src="assets/img/step1.jpg" alt="" loading="lazy" decoding="async">
+          <span class="proc-num">01</span>
+        </div>
+        <div class="proc-body">
+          <h3 data-i18n="proc.s1t">Цифровое сканирование</h3>
+          <p data-i18n="proc.s1s">Интраоральный сканер снимает зубы, прикус и линию десны с высокой точностью — без слепочной массы.</p>
+        </div>
+      </article>
+
+      <article class="proc-card reveal">
+        <div class="proc-media">
+          <img src="assets/img/step2.jpg" alt="" loading="lazy" decoding="async">
+          <span class="proc-num">02</span>
+        </div>
+        <div class="proc-body">
+          <h3 data-i18n="proc.s2t">Цифровое моделирование</h3>
+          <p data-i18n="proc.s2s">Планирование задаёт форму, положение, контактные точки и функцию ещё до начала работы.</p>
+        </div>
+      </article>
+
+      <article class="proc-card reveal">
+        <div class="proc-media">
+          <img src="assets/img/step3.jpg" alt="" loading="lazy" decoding="async">
+          <span class="proc-num">03</span>
+        </div>
+        <div class="proc-body">
+          <h3 data-i18n="proc.s3t">Фрезеровка CAD/CAM</h3>
+          <p data-i18n="proc.s3s">5-осевой станок вытачивает каждую реставрацию с микронной точностью и естественной гладкостью.</p>
+        </div>
+      </article>
+
+      <article class="proc-card reveal">
+        <div class="proc-media">
+          <img src="assets/img/step4.jpg" alt="" loading="lazy" decoding="async">
+          <span class="proc-num">04</span>
+        </div>
+        <div class="proc-body">
+          <h3 data-i18n="proc.s4t">Финальная проверка</h3>
+          <p data-i18n="proc.s4s">Каждая работа проверяется на точность посадки, комфорт и стабильность перед установкой.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICES ACCORDION ================= -->
+<section class="section" id="prices">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-label">/ 04 <span data-i18n="price.label">ЦЕНЫ</span></span>
+      <h2 class="sec-title"><span data-i18n="price.title1">Честный</span> <span class="grad" data-i18n="price.title2">прайс-лист</span></h2>
+      <p class="sec-text center" data-i18n="price.text">Нажмите на категорию, чтобы раскрыть полный список услуг и цен.</p>
+      <div class="tap-note"><svg class="finger" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-tap"/></svg><span data-i18n="price.tap">Нажмите на категорию — список раскроется</span></div>
+    </div>
+
+    <div class="accordion" id="accordion">
+
+      <div class="acc-item reveal">
+        <button class="acc-head" type="button">
+          <span class="acc-num">01</span>
+          <span class="acc-titles"><strong data-i18n="pr.t1">ПРАЙС</strong><small data-i18n="price.c1">Основные услуги</small></span>
+          <span class="acc-count">7</span>
+          <span class="acc-ico"><i></i><i></i></span>
+        </button>
+        <div class="acc-body"><div class="acc-inner">
+          <div class="p-row"><span data-i18n="pr.ultra">Чистка ультразвук</span><b>3200 <small>(65$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.airflow">Чистка аэрфлоу</span><b>3900 <small>(80$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.fill">Пломба</span><b>3400 <small>(70$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.compvnr">Композитный винир</span><b>4900 <small>(100$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.resto">Реставрация</span><b>3900 <small>(80$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.fillpost">Пломба+штифт</span><b>4200 <small>(85$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.white">Отбеливание</span><b>6900 <small>(140$)</small></b></div>
+        </div></div>
+      </div>
+
+      <div class="acc-item reveal">
+        <button class="acc-head" type="button">
+          <span class="acc-num">02</span>
+          <span class="acc-titles"><strong data-i18n="pr.t2">КАНАЛЫ</strong><small data-i18n="price.c2">Эндодонтическое лечение</small></span>
+          <span class="acc-count">5</span>
+          <span class="acc-ico"><i></i><i></i></span>
+        </button>
+        <div class="acc-body"><div class="acc-inner">
+          <div class="p-row"><span data-i18n="pr.ch1">1 канал</span><b>2700 <small>(55$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.ch2">2 канала</span><b>3200 <small>(65$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.ch3">3 канала</span><b>3700 <small>(75$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.ch4">4 канала</span><b>3900 <small>(80$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.ch5">5 каналов</span><b>4200 <small>(85$)</small></b></div>
+        </div></div>
+      </div>
+
+      <div class="acc-item reveal">
+        <button class="acc-head" type="button">
+          <span class="acc-num">03</span>
+          <span class="acc-titles"><strong data-i18n="pr.t3">ВРЕМЕННОЕ ПЛОМБИРОВАНИЕ ЛЕКАРСТВОМ</strong><small data-i18n="price.c3">Временное лечение · удаление · шинирование</small></span>
+          <span class="acc-count">9</span>
+          <span class="acc-ico"><i></i><i></i></span>
+        </button>
+        <div class="acc-body"><div class="acc-inner">
+          <div class="p-row"><span data-i18n="pr.ch1">1 канал</span><b>1400 <small>(30$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.ch23">2-3 канала</span><b>2400 <small>(50$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.ch4b">4 каналы</span><b>2700 <small>(55$)</small></b></div>
+          <div class="p-div"></div>
+          <div class="p-row"><span data-i18n="pr.extperm">Удаление постоянного</span><b>3200 <small>(65$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.exthard">Сложное удаление</span><b>3900-4900 <small>(80-100$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.extwis">Удаление зуба мудрости</span><b>3400-13300 <small>(70-270$)</small></b></div>
+          <div class="p-row wide"><span data-i18n="pr.unfill">Распломбировка каналов 1 - 400 (8$). 2 - 800 (15$). 3 - 1000 (20$)</span><b>400–1000 <small>(8–20$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.postout">Снятие штифта</span><b>500 <small>(10$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.splint">Шинирование</span><b>5800 <small>(120$)</small></b></div>
+        </div></div>
+      </div>
+
+      <div class="acc-item reveal">
+        <button class="acc-head" type="button">
+          <span class="acc-num">04</span>
+          <span class="acc-titles"><strong data-i18n="pr.t4">МОЛОЧНЫЕ ЗУБЫ (ДЕТИ)</strong><small data-i18n="price.c4">Детская стоматология</small></span>
+          <span class="acc-count">9</span>
+          <span class="acc-ico"><i></i><i></i></span>
+        </button>
+        <div class="acc-body"><div class="acc-inner">
+          <div class="p-row"><span data-i18n="pr.seal">Герметизация фиссур</span><b>1400 <small>(30$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.fluor">Фторирование</span><b>1700 <small>(35$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.extmilk">Удаление молочного</span><b>1400 <small>(30$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.kidhyg">Профгигиена у детей</span><b>1700 <small>(35$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.kidair">Детская чистка аэрфлоу</span><b>3200 <small>(65$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.kidfill">Детская пломба</span><b>2400 <small>(50$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.kidch">Детские каналы + пломба</span><b>3400 <small>(70$)</small></b></div>
+          <div class="p-row wide"><span data-i18n="pr.mta">МТА (Витальная экстирпация + реставрация)</span><b>5600 <small>(115$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.kidcrown">Детская коронка (циркон)</span><b>5400 <small>(110$)</small></b></div>
+        </div></div>
+      </div>
+
+      <div class="acc-item reveal">
+        <button class="acc-head" type="button">
+          <span class="acc-num">05</span>
+          <span class="acc-titles"><strong data-i18n="pr.t5">КОРОНКИ</strong><small data-i18n="price.c5">Протезирование и эстетика</small></span>
+          <span class="acc-count">5</span>
+          <span class="acc-ico"><i></i><i></i></span>
+        </button>
+        <div class="acc-body"><div class="acc-inner">
+          <div class="p-row"><span data-i18n="pr.postcr">Штифт под коронку</span><b>2400 <small>(50$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.fillcr">Пломба под коронку</span><b>2200 <small>(45$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.zir">Циркониевая коронка</span><b>11400 <small>(230$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.emax">Винир (EMAX)</span><b>17200 <small>(350$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.tmpcr">Временная коронка (лабораторная)</span><b>3400 <small>(70$)</small></b></div>
+        </div></div>
+      </div>
+
+      <div class="acc-item reveal">
+        <button class="acc-head" type="button">
+          <span class="acc-num">06</span>
+          <span class="acc-titles"><strong data-i18n="pr.t6">ИМПЛАНТАЦИЯ</strong><small data-i18n="price.c6">Премиальные системы</small></span>
+          <span class="acc-count">7</span>
+          <span class="acc-ico"><i></i><i></i></span>
+        </button>
+        <div class="acc-body"><div class="acc-inner">
+          <div class="p-row"><span>Bego</span><b>600€ <small>(700$)</small></b></div>
+          <div class="p-row"><span>Shtrauman</span><b>1000€ <small>(1100$)</small></b></div>
+          <div class="p-row"><span>Osstem</span><b>450$</b></div>
+          <div class="p-row"><span>Hiosem</span><b>600$</b></div>
+          <div class="p-div"></div>
+          <div class="p-row"><span data-i18n="pr.impcr">Коронка на импланте (циркон)</span><b>11400 <small>(230$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.sinc">Синус закрытый</span><b>300€ <small>(340$)</small></b></div>
+          <div class="p-row"><span data-i18n="pr.sino">Синус открытый</span><b>600€ <small>(670$)</small></b></div>
+        </div></div>
+      </div>
+
+    </div>
+
+    <div class="price-foot glass-card reveal">
+      <div>
+        <strong data-i18n="price.footT">Нужна точная стоимость лечения?</strong>
+        <p data-i18n="price.footS">Отправьте снимок или опишите проблему — администратор ответит в WhatsApp.</p>
+      </div>
+      <a href="https://wa.me/4917628514554" target="_blank" rel="noopener" class="btn btn-primary">
+        <span data-i18n="cta.ask">Спросить в WhatsApp</span>
+        <svg class="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        <span class="tap-ring"></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY US ================= -->
+<section class="section" id="why">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-label">/ 05 <span data-i18n="why.label">ПОЧЕМУ МЫ</span></span>
+      <h2 class="sec-title"><span data-i18n="why.title1">Причины</span> <span class="grad" data-i18n="why.title2">выбрать нас</span></h2>
+    </div>
+    <div class="why-grid">
+      <div class="glass-card why reveal"><span class="w-head"><span class="w-ico ico-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-doctor"/></svg></span><span class="w-num">01</span></span><h3 data-i18n="why.w1t">Врачи с опытом 15+ лет</h3><p data-i18n="why.w1s">Специалисты международного уровня и постоянное обучение.</p></div>
+      <div class="glass-card why reveal"><span class="w-head"><span class="w-ico ico-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-price"/></svg></span><span class="w-num">02</span></span><h3 data-i18n="why.w2t">Прозрачная цена</h3><p data-i18n="why.w2s">Полный прайс открыт на сайте. Никаких скрытых доплат.</p></div>
+      <div class="glass-card why reveal"><span class="w-head"><span class="w-ico ico-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-sparkle-shield"/></svg></span><span class="w-num">03</span></span><h3 data-i18n="why.w3t">Комфорт и стерильность</h3><p data-i18n="why.w3s">Одноразовые наборы, современная стерилизация, уют.</p></div>
+      <div class="glass-card why reveal"><span class="w-head"><span class="w-ico ico-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-globe"/></svg></span><span class="w-num">04</span></span><h3 data-i18n="why.w4t">4 языка общения</h3><p data-i18n="why.w4s">Русский, турецкий, арабский и узбекский — говорим на вашем.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LOCATIONS ================= -->
+<section class="section" id="locations">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-label">/ 06 <span data-i18n="loc.label">АДРЕСА</span></span>
+      <h2 class="sec-title"><span data-i18n="loc.title1">Два филиала</span> <span class="grad" data-i18n="loc.title2">в Стамбуле</span></h2>
+      <p class="sec-text center" data-i18n="loc.text">Нажмите на карточку филиала — откроется маршрут в Google Maps.</p>
+      <div class="tap-note"><svg class="finger" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-tap"/></svg><span data-i18n="loc.tap">Нажмите «Открыть карту» для маршрута</span></div>
+    </div>
+
+    <div class="loc-grid">
+      <a class="glass-card loc reveal" href="https://maps.app.goo.gl/t6eL57LWZRaMr3Qu5?g_st=it" target="_blank" rel="noopener">
+        <div class="loc-map"><svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-pin"/></svg><span class="ripple"></span></div>
+        <div class="loc-body">
+          <span class="loc-tag" data-i18n="loc.b1">Филиал 1</span>
+          <h3>Smile of Istanbul</h3>
+          <p class="loc-meta"><svg class="mini-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-clock"/></svg> <span dir="ltr">10:00 — 20:00</span> · <span data-i18n="loc.days">Пн–Вс</span></p>
+          <p class="loc-meta"><svg class="mini-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-phone"/></svg> <span dir="ltr">+49 176 28514554</span></p>
+          <span class="btn btn-glass btn-sm full"><span data-i18n="loc.open">Открыть карту</span><span class="tap-ring"></span></span>
+        </div>
+      </a>
+
+      <a class="glass-card loc reveal" href="https://maps.app.goo.gl/Kepda4P1WdYSMVVi9?g_st=it" target="_blank" rel="noopener">
+        <div class="loc-map alt"><svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-pin"/></svg><span class="ripple"></span></div>
+        <div class="loc-body">
+          <span class="loc-tag" data-i18n="loc.b2">Филиал 2</span>
+          <h3>Smile of Istanbul</h3>
+          <p class="loc-meta"><svg class="mini-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-clock"/></svg> <span dir="ltr">10:00 — 20:00</span> · <span data-i18n="loc.days">Пн–Вс</span></p>
+          <p class="loc-meta"><svg class="mini-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-phone"/></svg> <span dir="ltr">+49 176 28514554</span></p>
+          <span class="btn btn-glass btn-sm full"><span data-i18n="loc.open">Открыть карту</span><span class="tap-ring"></span></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT / CTA ================= -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="cta-box reveal">
+      <div class="cta-glow"></div>
+      <span class="sec-label light">/ 07 <span data-i18n="cnt.label">ЗАПИСЬ</span></span>
+      <h2 class="cta-title"><span data-i18n="cnt.title1">Запишитесь на приём</span><br><span class="grad" data-i18n="cnt.title2">прямо сейчас</span></h2>
+      <p class="cta-text" data-i18n="cnt.text">Администратор ответит в WhatsApp и подберёт удобное время. Работаем ежедневно с 10:00 до 20:00.</p>
+
+      <div class="cta-actions">
+        <a href="https://wa.me/4917628514554" target="_blank" rel="noopener" class="btn btn-primary btn-lg">
+          <svg class="ico-wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.157 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.599 5.317l-.999 3.648 3.889-.664zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.767.967-.94 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.496.099-.199.05-.372-.025-.521-.074-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          <span data-i18n="cnt.wa">WhatsApp Administrator</span>
+          <span class="tap-ring"></span>
+        </a>
+        <a href="tel:+4917628514554" class="btn btn-glass btn-lg">
+          <svg class="mini-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-phone"/></svg><span dir="ltr">+49 176 28514554</span>
+          <span class="tap-ring"></span>
+        </a>
+      </div>
+
+      <div class="cta-hours">
+        <span class="live-dot"></span>
+        <span data-i18n="cnt.hours">Ежедневно</span>&nbsp;<span dir="ltr">10:00 — 20:00</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="f-brand">
+      <span class="logo-icon small"><img src="assets/img/logo-tooth.png" alt="" width="256" height="238" loading="lazy" decoding="async"></span>
+      <div>
+        <strong>Smile of Istanbul</strong>
+        <p data-i18n="foot.tag">Премиальная стоматология · Стамбул</p>
+      </div>
+    </div>
+    <div class="f-links">
+      <a href="#services" data-i18n="nav.services">Услуги</a>
+      <a href="#prices" data-i18n="nav.prices">Цены</a>
+      <a href="#locations" data-i18n="nav.locations">Адреса</a>
+      <a href="https://wa.me/4917628514554" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <p class="f-copy">© <span id="year">2026</span> Smile of Istanbul. <span data-i18n="foot.rights">Все права защищены.</span></p>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="wa-float" href="https://wa.me/4917628514554" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.157 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.599 5.317l-.999 3.648 3.889-.664zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.767.967-.94 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.496.099-.199.05-.372-.025-.521-.074-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  <span class="wa-pulse"></span>
+  <span class="wa-label" data-i18n="cta.waAdmin">WhatsApp Administrator</span>
+</a>
+
+<!-- SVG DEFS -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- ENAMEL -->
+    <linearGradient id="toothGrad" x1="0.1" y1="0" x2="0.94" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="26%" stop-color="#fbfdff"/>
+      <stop offset="52%" stop-color="#e6f1fe"/>
+      <stop offset="74%" stop-color="#c2daf4"/>
+      <stop offset="92%" stop-color="#9dc2e6"/>
+      <stop offset="100%" stop-color="#c9e2f8"/>
+    </linearGradient>
+    <linearGradient id="rootShade" x1="0" y1="0.42" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#0b3f75" stop-opacity="0"/>
+      <stop offset="60%" stop-color="#0b3f75" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#072a4f" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="neckShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5e8fc0" stop-opacity="0.35"/>
+      <stop offset="45%" stop-color="#5e8fc0" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#4a7cae" stop-opacity="0.4"/>
+    </linearGradient>
+    <radialGradient id="sheen" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rim" cx="0.5" cy="0.5" r="0.52">
+      <stop offset="0%" stop-color="#cfe8ff" stop-opacity="0"/>
+      <stop offset="72%" stop-color="#cfe8ff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.9"/>
+    </radialGradient>
+
+    <!-- realistic molar: crown with cusps + two roots -->
+    <g id="tooth-art">
+      <use href="#tooth-path" fill="url(#toothGrad)"/>
+      <use href="#tooth-path" fill="url(#rootShade)"/>
+      <use href="#tooth-path" fill="url(#rim)"/>
+      <!-- occlusal (chewing) surface, just under the cusps -->
+      <path d="M26 25c6-9 16-14 26-14 3 0 5 7 8 7s5-7 8-7c10 0 20 5 26 14-7 10-19 15-34 15s-27-5-34-15z"
+            fill="#f2f8ff" opacity=".55"/>
+      <!-- fissures -->
+      <path d="M28 26c9 6 19 9 32 9s23-3 32-9" fill="none" stroke="#86afd8" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+      <path d="M45 31V19M77 31V19" fill="none" stroke="#86afd8" stroke-opacity=".22" stroke-width="1.6" stroke-linecap="round"/>
+      <!-- cervical (neck) shading -->
+      <path d="M22 58c11 7 24 10 38 10s27-3 38-10c0 6 0 11-1 17-11 6-24 9-37 9s-26-3-37-9c-1-6-1-11-1-17z"
+            fill="url(#neckShade)"/>
+      <!-- root furcation -->
+      <path d="M61 84c-3 7-6 18-8 30M61 84c3 7 6 18 8 30" fill="none" stroke="#6b9bcb" stroke-opacity=".3" stroke-width="2" stroke-linecap="round"/>
+      <!-- enamel highlights -->
+      <ellipse cx="40" cy="42" rx="12" ry="23" transform="rotate(-14 40 42)" fill="url(#sheen)" opacity=".9"/>
+      <ellipse cx="88" cy="54" rx="5" ry="14" transform="rotate(9 88 54)" fill="url(#sheen)" opacity=".45"/>
+      <ellipse cx="36" cy="105" rx="4" ry="16" transform="rotate(7 36 105)" fill="url(#sheen)" opacity=".35"/>
+    </g>
+    <!-- FLAGS -->
+    <symbol id="fl-ru" viewBox="0 0 24 16">
+      <rect width="24" height="16" fill="#fff"/>
+      <rect y="5.33" width="24" height="5.34" fill="#0039A6"/>
+      <rect y="10.67" width="24" height="5.33" fill="#D52B1E"/>
+    </symbol>
+    <symbol id="fl-tr" viewBox="0 0 24 16">
+      <rect width="24" height="16" fill="#E30A17"/>
+      <circle cx="9" cy="8" r="4" fill="#fff"/>
+      <circle cx="10.3" cy="8" r="3.2" fill="#E30A17"/>
+      <polygon fill="#fff" points="15.1,6.2 15.51,7.44 16.81,7.44 15.76,8.21 16.16,9.46 15.1,8.69 14.04,9.46 14.44,8.21 13.39,7.44 14.69,7.44"/>
+    </symbol>
+    <symbol id="fl-ar" viewBox="0 0 24 16">
+      <rect width="24" height="16" fill="#00732F"/>
+      <rect y="5.33" width="24" height="5.34" fill="#fff"/>
+      <rect y="10.67" width="24" height="5.33" fill="#000"/>
+      <rect width="6.4" height="16" fill="#FF0000"/>
+    </symbol>
+    <symbol id="fl-uz" viewBox="0 0 24 16">
+      <rect width="24" height="16" fill="#fff"/>
+      <rect width="24" height="5" fill="#0099B5"/>
+      <rect y="11" width="24" height="5" fill="#1EB53A"/>
+      <rect y="4.6" width="24" height="0.8" fill="#CE1126"/>
+      <rect y="10.6" width="24" height="0.8" fill="#CE1126"/>
+      <circle cx="4.4" cy="2.5" r="1.7" fill="#fff"/>
+      <circle cx="5.4" cy="2.4" r="1.7" fill="#0099B5"/>
+      <circle cx="8" cy="1.4" r=".38" fill="#fff"/>
+      <circle cx="8" cy="3.2" r=".38" fill="#fff"/>
+      <circle cx="9.7" cy="1.4" r=".38" fill="#fff"/>
+      <circle cx="9.7" cy="3.2" r=".38" fill="#fff"/>
+      <circle cx="11.4" cy="1.4" r=".38" fill="#fff"/>
+      <circle cx="11.4" cy="3.2" r=".38" fill="#fff"/>
+    </symbol>
+
+    <!-- ===== LINE ICON SET (24x24, stroked by .ico-tile) ===== -->
+    <symbol id="ic-brush" viewBox="0 0 24 24">
+      <rect x="6.6" y="5.6" width="10.8" height="4.6" rx="1.6"/>
+      <path d="M8.6 5.6V2.4M11 5.6V1.9M13 5.6V1.9M15.4 5.6V2.4"/>
+      <path d="M12 10.2v3"/>
+      <rect x="10.2" y="13.2" width="3.6" height="8.4" rx="1.8"/>
+    </symbol>
+
+    <symbol id="ic-shine" viewBox="0 0 24 24">
+      <g transform="translate(5.2,3.4) scale(0.118)"><use href="#tooth-path" fill="none" stroke="currentColor" stroke-width="13"/></g>
+      <path d="M3.5 4.3l.66 1.74L5.9 6.7l-1.74.66L3.5 9.1l-.66-1.74L1.1 6.7l1.74-.66z" fill="currentColor" stroke="none"/>
+      <path d="M20.6 12.4l.52 1.38 1.38.52-1.38.52-.52 1.38-.52-1.38-1.38-.52 1.38-.52z" fill="currentColor" stroke="none"/>
+    </symbol>
+
+    <symbol id="ic-canal" viewBox="0 0 24 24">
+      <g transform="translate(4.4,2.2) scale(0.128)"><use href="#tooth-path" fill="none" stroke="currentColor" stroke-width="12"/></g>
+      <path d="M10.5 11.4l-.6 7.4" stroke-dasharray="2.7 1.3"/>
+      <path d="M13.5 11.4l.6 7.4" stroke-dasharray="2.7 1.3"/>
+    </symbol>
+
+    <symbol id="ic-crown" viewBox="0 0 24 24">
+      <path d="M3.4 18.9h17.2"/>
+      <path d="M4.6 18.9L3.2 7.4l4.8 3.5L12 4.1l4 6.8 4.8-3.5-1.4 11.5"/>
+      <circle cx="12" cy="13.8" r="1.15" fill="currentColor" stroke="none"/>
+    </symbol>
+
+    <symbol id="ic-implant" viewBox="0 0 24 24">
+      <path d="M7.4 7.1c0-2.6 2.1-4.5 4.6-4.5s4.6 1.9 4.6 4.5c0 1-.3 1.9-.8 2.7H8.2c-.5-.8-.8-1.7-.8-2.7z"/>
+      <path d="M10.3 9.8l-.3 10.2c0 1 .9 1.8 2 1.8s2-.8 2-1.8l-.3-10.2"/>
+      <path d="M9.9 12.6h4.2M10.1 15.2h3.8M10.3 17.8h3.4"/>
+    </symbol>
+
+    <symbol id="ic-kid" viewBox="0 0 24 24">
+      <g transform="translate(4.4,2.2) scale(0.128)"><use href="#tooth-path" fill="none" stroke="currentColor" stroke-width="12"/></g>
+      <circle cx="10.2" cy="9.6" r=".9" fill="currentColor" stroke="none"/>
+      <circle cx="13.8" cy="9.6" r=".9" fill="currentColor" stroke="none"/>
+      <path d="M10.1 12.4c.5.7 1.1 1.05 1.9 1.05s1.4-.35 1.9-1.05"/>
+    </symbol>
+
+    <symbol id="ic-bolt" viewBox="0 0 24 24">
+      <path d="M13.3 2.4L4.6 13.9h6.3L10.7 21.6l8.7-11.5h-6.3z"/>
+    </symbol>
+
+    <symbol id="ic-diamond" viewBox="0 0 24 24">
+      <path d="M6.4 3h11.2l3.6 5.6L12 21 2.8 8.6z"/>
+      <path d="M2.8 8.6h18.4M9.2 3L6.4 8.6 12 21l5.6-12.4L14.8 3"/>
+    </symbol>
+
+    <symbol id="ic-shield" viewBox="0 0 24 24">
+      <path d="M12 2.4l7.8 2.9v5.9c0 4.9-3.3 9.2-7.8 10.4-4.5-1.2-7.8-5.5-7.8-10.4V5.3z"/>
+      <path d="M8.9 11.9l2.1 2.1 4.1-4.2"/>
+    </symbol>
+
+    <symbol id="ic-scan" viewBox="0 0 24 24">
+      <path d="M2.8 8.4V5.4a2.6 2.6 0 012.6-2.6h3M15.6 2.8h3a2.6 2.6 0 012.6 2.6v3M21.2 15.6v3a2.6 2.6 0 01-2.6 2.6h-3M8.4 21.2h-3a2.6 2.6 0 01-2.6-2.6v-3"/>
+      <g transform="translate(7.9,6.3) scale(0.0735)"><use href="#tooth-path" fill="none" stroke="currentColor" stroke-width="20"/></g>
+    </symbol>
+
+    <symbol id="ic-heart" viewBox="0 0 24 24">
+      <path d="M12 20.6s-8-5-8-10.8A4.9 4.9 0 0112 7.6a4.9 4.9 0 018 2.2c0 5.8-8 10.8-8 10.8z"/>
+    </symbol>
+
+    <symbol id="ic-doctor" viewBox="0 0 24 24">
+      <circle cx="12" cy="6.3" r="3.4"/>
+      <path d="M4.5 21.3v-1.5c0-3.2 3.4-5.8 7.5-5.8s7.5 2.6 7.5 5.8v1.5"/>
+      <path d="M12 16.4v3.6M10.2 18.2h3.6"/>
+    </symbol>
+
+    <symbol id="ic-price" viewBox="0 0 24 24">
+      <path d="M12.4 2.6h7.2a1.8 1.8 0 011.8 1.8v7.2a1.8 1.8 0 01-.53 1.27l-8.2 8.2a1.8 1.8 0 01-2.54 0l-7.2-7.2a1.8 1.8 0 010-2.54l8.2-8.2A1.8 1.8 0 0112.4 2.6z"/>
+      <circle cx="16.9" cy="7.1" r="1.5"/>
+    </symbol>
+
+    <symbol id="ic-globe" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.3"/>
+      <path d="M2.7 12h18.6"/>
+      <path d="M12 2.7c2.45 2.55 3.8 5.85 3.8 9.3s-1.35 6.75-3.8 9.3c-2.45-2.55-3.8-5.85-3.8-9.3S9.55 5.25 12 2.7z"/>
+    </symbol>
+
+    <symbol id="ic-sparkle-shield" viewBox="0 0 24 24">
+      <path d="M12 2.4l7.8 2.9v5.9c0 4.9-3.3 9.2-7.8 10.4-4.5-1.2-7.8-5.5-7.8-10.4V5.3z"/>
+      <path d="M12 8.2l1.05 2.75L15.8 12l-2.75 1.05L12 15.8l-1.05-2.75L8.2 12l2.75-1.05z" fill="currentColor" stroke="none"/>
+    </symbol>
+
+    <symbol id="ic-pin" viewBox="0 0 24 24">
+      <path d="M12 21.4s7-6.1 7-11.2a7 7 0 10-14 0c0 5.1 7 11.2 7 11.2z"/>
+      <circle cx="12" cy="10" r="2.6"/>
+    </symbol>
+
+
+    <symbol id="ic-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.2"/>
+      <path d="M12 6.6V12l3.6 2.2"/>
+    </symbol>
+
+    <symbol id="ic-phone" viewBox="0 0 24 24">
+      <path d="M21.3 16.9v2.8a1.9 1.9 0 01-2.07 1.9 18.8 18.8 0 01-8.2-2.92 18.5 18.5 0 01-5.7-5.7A18.8 18.8 0 012.4 4.75 1.9 1.9 0 014.29 2.7h2.8a1.9 1.9 0 011.9 1.63c.12.91.35 1.8.68 2.65a1.9 1.9 0 01-.43 2L8.1 10.1a15.2 15.2 0 005.7 5.7l1.12-1.13a1.9 1.9 0 012-.43c.85.33 1.74.56 2.65.68a1.9 1.9 0 011.63 1.93z"/>
+    </symbol>
+
+    <symbol id="ic-tap" viewBox="0 0 24 24">
+      <path d="M9.4 11.3V5.6a1.9 1.9 0 113.8 0v5"/>
+      <path d="M13.2 10.8a1.7 1.7 0 013.4 0v.9"/>
+      <path d="M16.6 11.7a1.7 1.7 0 013.4 0v3.1a6.6 6.6 0 01-6.6 6.6h-1.3a6 6 0 01-4.3-1.8l-3.5-3.6a1.8 1.8 0 012.5-2.6l2.6 2.2"/>
+    </symbol>
+
+    <symbol id="ic-wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.157 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.599 5.317l-.999 3.648 3.889-.664zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.767.967-.94 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.496.099-.199.05-.372-.025-.521-.074-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></symbol>
+
+    <path id="tooth-path"
+      d="M24 22C30 13 41 8 52 8c4 0 5 8 8 8s4-8 8-8c11 0 22 5 28 14 6 8 8 17 6 26-2 9-5 16-6 24-1 10-1 20 0 30 2 12 5 24 4 33-1 7-3 12-8 12-6 0-8-8-10-18-3-13-5-27-8-36-2-7-5-11-13-11s-11 4-13 11c-3 9-5 23-8 36-2 10-4 18-10 18-5 0-7-5-8-12-1-9 2-21 4-33 1-10 1-20 0-30-1-8-4-15-6-24-2-9 0-18 6-26z"/>
+    <path id="tooth-outline" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"
+      d="M24 22C30 13 41 8 52 8c4 0 5 8 8 8s4-8 8-8c11 0 22 5 28 14 6 8 8 17 6 26-2 9-5 16-6 24-1 10-1 20 0 30 2 12 5 24 4 33-1 7-3 12-8 12-6 0-8-8-10-18-3-13-5-27-8-36-2-7-5-11-13-11s-11 4-13 11c-3 9-5 23-8 36-2 10-4 18-10 18-5 0-7-5-8-12-1-9 2-21 4-33 1-10 1-20 0-30-1-8-4-15-6-24-2-9 0-18 6-26z"/>
+  </defs>
+</svg>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/quiz.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

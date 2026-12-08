@@ -1,0 +1,21 @@
+# dependencies / build
+node_modules/
+dist/
+build/
+*.log
+
+# secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+
+# editor / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
