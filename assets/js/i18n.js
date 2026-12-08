@@ -75,6 +75,16 @@ window.I18N = {
     "pr.seal":"Герметизация фиссур","pr.fluor":"Фторирование","pr.extmilk":"Удаление молочного","pr.kidhyg":"Профгигиена у детей","pr.kidair":"Детская чистка аэрфлоу","pr.kidfill":"Детская пломба","pr.kidch":"Детские каналы + пломба","pr.mta":"МТА (Витальная экстирпация + реставрация)","pr.kidcrown":"Детская коронка (циркон)",
     "pr.postcr":"Штифт под коронку","pr.fillcr":"Пломба под коронку","pr.zir":"Циркониевая коронка","pr.emax":"Винир (EMAX)","pr.tmpcr":"Временная коронка (лабораторная)",
     "pr.impcr":"Коронка на импланте (циркон)","pr.sinc":"Синус закрытый","pr.sino":"Синус открытый",
+    /* --- before / after rail --- */
+    "case.label":"РЕЗУЛЬТАТ","case.title1":"До","case.title2":"и после",
+    "case.text":"Листайте вбок — посмотрите, что даёт каждое лечение.",
+    "case.before":"До","case.after":"После",
+    "case.1t":"Отбеливание зубов","case.1s":"Пожелтевшая эмаль возвращает естественный белый оттенок — без вреда для зуба.",
+    "case.2t":"Пломба","case.2s":"Кариес убирают, полость восстанавливают композитом точно под цвет эмали.",
+    "case.3t":"Имплантация","case.3s":"На место утраченного зуба ставят титановый имплант, сверху — циркониевую коронку.",
+    "case.4t":"Виниры и коронки","case.4s":"Сколотые и неровные зубы выравнивают винирами или коронками.",
+    "case.note":"Изображения — наглядные иллюстрации, а не фотографии пациентов. Результат индивидуален и зависит от исходной ситуации.",
+
     "price.footT":"Нужна точная стоимость лечения?",
     "price.footS":"Отправьте снимок или опишите проблему — администратор ответит в WhatsApp.",
 
@@ -164,6 +174,16 @@ window.I18N = {
     "pr.seal":"Fissür örtücü","pr.fluor":"Florür uygulaması","pr.extmilk":"Süt dişi çekimi","pr.kidhyg":"Çocukta profesyonel temizlik","pr.kidair":"Çocuk Air Flow temizlik","pr.kidfill":"Çocuk dolgusu","pr.kidch":"Çocuk kanal tedavisi + dolgu","pr.mta":"MTA (vital ekstirpasyon + restorasyon)","pr.kidcrown":"Çocuk kronu (zirkonyum)",
     "pr.postcr":"Kron altı post","pr.fillcr":"Kron altı dolgu","pr.zir":"Zirkonyum kron","pr.emax":"Lamina (EMAX)","pr.tmpcr":"Geçici kron (laboratuvar)",
     "pr.impcr":"İmplant üstü kron (zirkonyum)","pr.sinc":"Kapalı sinüs lifting","pr.sino":"Açık sinüs lifting",
+    /* --- before / after rail --- */
+    "case.label":"SONUÇ","case.title1":"Öncesi","case.title2":"ve sonrası",
+    "case.text":"Yana kaydırın — her tedavinin ne sağladığını görün.",
+    "case.before":"Öncesi","case.after":"Sonrası",
+    "case.1t":"Diş beyazlatma","case.1s":"Sararmış mine, dişe zarar vermeden doğal beyazlığına döner.",
+    "case.2t":"Dolgu","case.2s":"Çürük temizlenir, boşluk mine rengindeki kompozitle onarılır.",
+    "case.3t":"İmplant","case.3s":"Kaybedilen dişin yerine titanyum implant, üstüne zirkonyum kron yerleştirilir.",
+    "case.4t":"Lamina ve kron","case.4s":"Kırık ve düzensiz dişler lamina ya da kronla düzeltilir.",
+    "case.note":"Görseller açıklayıcı illüstrasyondur, hasta fotoğrafı değildir. Sonuç kişiye ve başlangıç durumuna göre değişir.",
+
     "price.footT":"Net tedavi fiyatı mı gerekiyor?",
     "price.footS":"Röntgeninizi gönderin ya da sorunu anlatın — yönetici WhatsApp'tan yanıtlasın.",
 
@@ -253,6 +273,16 @@ window.I18N = {
     "pr.seal":"سد الشقوق","pr.fluor":"تطبيق الفلورايد","pr.extmilk":"خلع سن لبني","pr.kidhyg":"تنظيف احترافي للأطفال","pr.kidair":"تنظيف Air Flow للأطفال","pr.kidfill":"حشوة أطفال","pr.kidch":"علاج قنوات الأطفال + حشوة","pr.mta":"MTA (استئصال حيوي + ترميم)","pr.kidcrown":"تاج أطفال (زركونيا)",
     "pr.postcr":"وتد تحت التاج","pr.fillcr":"حشوة تحت التاج","pr.zir":"تاج زركونيا","pr.emax":"فينير (EMAX)","pr.tmpcr":"تاج مؤقت (مخبري)",
     "pr.impcr":"تاج على الزرعة (زركونيا)","pr.sinc":"رفع الجيب المغلق","pr.sino":"رفع الجيب المفتوح",
+    /* --- before / after rail --- */
+    "case.label":"النتيجة","case.title1":"قبل","case.title2":"وبعد",
+    "case.text":"اسحب جانباً لترى ما تحققه كل خطة علاج.",
+    "case.before":"قبل","case.after":"بعد",
+    "case.1t":"تبييض الأسنان","case.1s":"يستعيد المينا المصفرّ بياضه الطبيعي دون الإضرار بالسن.",
+    "case.2t":"الحشوة","case.2s":"يُزال التسوّس ويُرمَّم التجويف بحشوة كومبوزيت بلون المينا.",
+    "case.3t":"زراعة الأسنان","case.3s":"توضع مكان السن المفقود زرعة تيتانيوم يعلوها تاج من الزركونيا.",
+    "case.4t":"الفينير والتيجان","case.4s":"تُسوّى الأسنان المكسورة وغير المنتظمة بالفينير أو التيجان.",
+    "case.note":"الصور رسوم توضيحية وليست صور مرضى. النتيجة تختلف من شخص لآخر وحسب الحالة الأولية.",
+
     "price.footT":"تحتاج تكلفة علاج دقيقة؟",
     "price.footS":"أرسل صورة الأشعة أو صف المشكلة — سيرد عليك المسؤول عبر واتساب.",
 
@@ -342,6 +372,16 @@ window.I18N = {
     "pr.seal":"Fissuralarni germetizatsiya qilish","pr.fluor":"Ftorlash","pr.extmilk":"Sut tishni olish","pr.kidhyg":"Bolalarda professional gigiyena","pr.kidair":"Bolalar uchun Air Flow tozalash","pr.kidfill":"Bolalar plombasi","pr.kidch":"Bolalar kanallari + plomba","pr.mta":"MTA (vital ekstirpatsiya + restavratsiya)","pr.kidcrown":"Bolalar koronkasi (sirkon)",
     "pr.postcr":"Koronka ostiga shtift","pr.fillcr":"Koronka ostiga plomba","pr.zir":"Sirkon koronka","pr.emax":"Vinir (EMAX)","pr.tmpcr":"Vaqtinchalik koronka (laboratoriya)",
     "pr.impcr":"Implant ustiga koronka (sirkon)","pr.sinc":"Yopiq sinus ko‘tarish","pr.sino":"Ochiq sinus ko‘tarish",
+    /* --- before / after rail --- */
+    "case.label":"NATIJA","case.title1":"Oldin","case.title2":"va keyin",
+    "case.text":"Yonga suring — har bir davolash qanday natija berishini ko‘ring.",
+    "case.before":"Oldin","case.after":"Keyin",
+    "case.1t":"Tishni oqartirish","case.1s":"Sarg‘aygan emal tishga zarar yetkazmasdan tabiiy oq rangiga qaytadi.",
+    "case.2t":"Plomba","case.2s":"Kariyes tozalanadi, bo‘shliq emal rangidagi kompozit bilan tiklanadi.",
+    "case.3t":"Implantatsiya","case.3s":"Yo‘qolgan tish o‘rniga titan implant, ustiga sirkon koronka o‘rnatiladi.",
+    "case.4t":"Vinir va koronka","case.4s":"Singan va notekis tishlar vinir yoki koronka bilan tekislanadi.",
+    "case.note":"Rasmlar — ko‘rgazmali illyustratsiya, haqiqiy bemor suratlari emas. Natija har bir odamda va boshlang‘ich holatga qarab har xil bo‘ladi.",
+
     "price.footT":"Aniq davolash narxi kerakmi?",
     "price.footS":"Rentgen suratini yuboring yoki muammoni yozing — administrator WhatsApp orqali javob beradi.",
 

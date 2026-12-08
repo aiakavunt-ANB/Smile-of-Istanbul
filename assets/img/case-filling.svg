@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08203c"/><stop offset=".55" stop-color="#04121f"/><stop offset="1" stop-color="#020d19"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".4" r=".62">
+      <stop offset="0" stop-color="#d4a85f" stop-opacity=".17"/><stop offset="1" stop-color="#d4a85f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tw" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#f1f6fa"/><stop offset="1" stop-color="#cfdce7"/>
+    </linearGradient>
+    <linearGradient id="ty" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eeddab"/><stop offset=".55" stop-color="#dcc17a"/><stop offset="1" stop-color="#b4914b"/>
+    </linearGradient>
+    <linearGradient id="tg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2e4e0"/><stop offset=".55" stop-color="#cdd0cb"/><stop offset="1" stop-color="#a9ada8"/>
+    </linearGradient>
+    <linearGradient id="gum" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7e3f4c"/><stop offset="1" stop-color="#5d2b36"/>
+    </linearGradient>
+    <linearGradient id="bone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a5a6d"/><stop offset="1" stop-color="#33404f"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7d8a99"/><stop offset=".35" stop-color="#dde4ec"/>
+      <stop offset=".65" stop-color="#aab6c4"/><stop offset="1" stop-color="#6e7b8a"/>
+    </linearGradient>
+    <linearGradient id="comp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/><stop offset="1" stop-color="#dde8f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect width="800" height="520" fill="url(#glow)"/>
+<g transform="translate(400 260) scale(1.12) translate(-400 -300)">
+  <ellipse cx="215" cy="452" rx="112" ry="16" fill="#000" opacity=".26"/>
+  <ellipse cx="585" cy="452" rx="112" ry="16" fill="#000" opacity=".26"/>
+<path d="M135.2 296.20000000000005 H203.6 L177 473.00000000000006 Q167.5 483.00000000000006 158 473.00000000000006 Z" fill="url(#tg)" opacity=".92"/><path d="M226.4 296.20000000000005 H294.8 L272 473.00000000000006 Q262.5 483.00000000000006 253 473.00000000000006 Z" fill="url(#tg)" opacity=".92"/><path d="M120 200.388
+    C120 164.82 139 150 169.4 160.374
+    C190.3 144.072 207.4 152.964 215 167.784
+    C222.60000000000002 152.964 239.7 144.072 260.6 160.374
+    C291 150 310 164.82 310 200.388
+    V298.20000000000005 H120 Z" fill="url(#tg)"/>
+  <path d="M181 168 q18 -16 40 -8 q24 9 22 34 q-2 26 -26 30 q-30 5 -38 -20 q-6 -20 2 -36 Z" fill="#1b0f07"/>
+  <path d="M193 180 q14 -10 30 -2 q14 8 10 26 q-4 16 -22 16 q-20 0 -22 -18 q-1 -14 4 -22 Z" fill="#0c0704"/>
+  <path d="M243 190 l10 26 M169 206 l-8 22" stroke="#3a2516" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M505.2 296.20000000000005 H573.6 L547 473.00000000000006 Q537.5 483.00000000000006 528 473.00000000000006 Z" fill="url(#tw)" opacity=".92"/><path d="M596.4 296.20000000000005 H664.8 L642 473.00000000000006 Q632.5 483.00000000000006 623 473.00000000000006 Z" fill="url(#tw)" opacity=".92"/><path d="M490 200.388
+    C490 164.82 509 150 539.4 160.374
+    C560.3 144.072 577.4 152.964 585 167.784
+    C592.6 152.964 609.7 144.072 630.6 160.374
+    C661 150 680 164.82 680 200.388
+    V298.20000000000005 H490 Z" fill="url(#tw)"/>
+  <path d="M551 168 q18 -16 40 -8 q24 9 22 34 q-2 26 -26 30 q-30 5 -38 -20 q-6 -20 2 -36 Z" fill="url(#comp)"/>
+  <path d="M551 168 q18 -16 40 -8 q24 9 22 34 q-2 26 -26 30 q-30 5 -38 -20 q-6 -20 2 -36 Z" fill="none" stroke="#9fb3c4" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M567 172 q16 -8 30 2" stroke="#ffffff" stroke-opacity=".85" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+  <g opacity=".85">
+    <line x1="400" y1="34" x2="400" y2="486" stroke="#d4a85f" stroke-opacity=".38" stroke-width="2" stroke-dasharray="7 9"/>
+    <circle cx="400" cy="260" r="23" fill="#0a1d33" stroke="#d4a85f" stroke-opacity=".55" stroke-width="1.6"/>
+    <path d="M392 260 h16 M403 255 l5 5 -5 5" fill="none" stroke="#e2bd80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

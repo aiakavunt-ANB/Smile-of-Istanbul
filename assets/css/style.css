@@ -503,6 +503,90 @@ html[dir="rtl"] .hero::after{
 .r-actions .ico-wa{width:18px;height:18px;flex:none}
 .r-note{font-size:12px;color:var(--tx-dim);line-height:1.5}
 
+/* ============ BEFORE / AFTER RAIL ============ */
+.cases-section{padding:64px 0 22px;--cw:clamp(268px,56vw,430px)}
+.cases-section .sec-head{margin-bottom:8px}
+
+.case-rail{
+  overflow-x:auto;overflow-y:hidden;
+  scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;-ms-overflow-style:none;
+  padding:30px 0 34px;
+  /* the rail itself is the scroll container, so it must not be clipped
+     by .container — it spans the full width and pads itself instead */
+}
+.case-rail::-webkit-scrollbar{display:none}
+.case-rail:focus-visible{outline:2px solid var(--gold-stroke);outline-offset:-4px;border-radius:18px}
+
+.case-track{
+  display:flex;align-items:flex-start;gap:24px;width:max-content;
+  padding-inline:calc(50vw - var(--cw)/2);
+}
+
+.case-card{
+  flex:0 0 var(--cw);
+  scroll-snap-align:center;
+  border-radius:24px;overflow:hidden;
+  background:linear-gradient(160deg,rgba(132,170,214,.11),rgba(132,170,214,.035));
+  border:1px solid var(--stroke);
+  box-shadow:0 22px 54px rgba(0,0,0,.45);
+  transform:scale(.86);opacity:.42;
+  transition:transform .45s var(--ease),opacity .45s var(--ease),border-color .45s var(--ease);
+}
+.case-card.is-active{transform:scale(1);opacity:1;border-color:var(--gold-stroke);box-shadow:0 26px 64px rgba(0,0,0,.55)}
+
+.case-media{position:relative;aspect-ratio:800/520;background:#04121f}
+.case-media img{width:100%;height:100%;object-fit:cover;display:block}
+/* Arabic reads right to left, so the "before" side of the drawing — and the
+   arrow inside it — have to flip with the tags. */
+html[dir="rtl"] .case-media img{transform:scaleX(-1)}
+.case-tag{
+  position:absolute;bottom:12px;
+  padding:5px 13px;border-radius:999px;border:1px solid;
+  font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+}
+.case-tag.b{inset-inline-start:12px;color:var(--gold-200);background:rgba(6,18,33,.8);border-color:var(--gold-stroke)}
+.case-tag.a{inset-inline-end:12px;color:#14233a;background:linear-gradient(135deg,var(--gold-200),var(--gold-600));border-color:transparent}
+
+.case-body{padding:20px 22px 24px}
+.case-body h3{font-family:var(--font-h);font-size:20px;font-weight:700;letter-spacing:-.01em;margin-bottom:7px}
+.case-body p{font-size:14.5px;line-height:1.62;color:var(--tx-soft)}
+
+/* pill controls, mirrors the accordion / hero button language */
+.case-bar{
+  display:flex;align-items:center;justify-content:center;gap:4px;
+  width:max-content;max-width:100%;margin:0 auto;
+  padding:8px 10px;border-radius:999px;
+  background:rgba(132,170,214,.08);border:1px solid var(--stroke);
+}
+.case-arrow{
+  display:inline-grid;place-items:center;flex:none;width:42px;height:42px;border-radius:50%;
+  color:var(--gold-200);border:1px solid var(--gold-stroke);background:rgba(212,168,95,.07);
+  transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease);
+}
+.case-arrow svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.case-arrow:hover{background:linear-gradient(135deg,var(--gold-200),var(--gold-600));color:#14233a;border-color:transparent}
+html[dir="rtl"] .case-arrow svg{transform:scaleX(-1)}
+.case-sep{width:1px;height:22px;background:var(--stroke-2);flex:none}
+.case-now{
+  min-width:min(230px,42vw);padding:0 16px;text-align:center;
+  font-size:15px;font-weight:700;color:var(--tx);
+}
+
+.case-dots{display:flex;justify-content:center;gap:9px;margin-top:18px}
+.case-dot{
+  width:8px;height:8px;border-radius:50%;flex:none;padding:0;
+  background:rgba(226,189,128,.26);
+  transition:background .3s var(--ease),width .3s var(--ease);
+}
+.case-dot.on{width:24px;border-radius:999px;background:linear-gradient(90deg,var(--gold-200),var(--gold-600))}
+
+.case-note{
+  max-width:620px;margin:22px auto 0;text-align:center;
+  font-size:12.5px;line-height:1.6;color:var(--tx-dim);
+}
+
 /* ============ SECTIONS ============ */
 .section{padding:96px 0;position:relative}
 .sec-head{text-align:center;max-width:740px;margin:0 auto 54px}
@@ -828,6 +912,15 @@ html[dir="rtl"] .logo-text{align-items:flex-start}
   .stat:nth-child(3)::before{display:none}
   .serv-grid,.why-grid,.about-cards,.proc-grid{grid-template-columns:1fr}
   .quiz-section{padding:44px 0 6px}
+  .cases-section{padding:48px 0 16px;--cw:min(80vw,330px)}
+  .case-track{gap:16px}
+  .case-card{transform:scale(.9);opacity:.5}
+  .case-body{padding:16px 17px 19px}
+  .case-body h3{font-size:17.5px}
+  .case-body p{font-size:13.5px}
+  .case-bar{gap:2px;padding:7px 8px}
+  .case-arrow{width:38px;height:38px}
+  .case-now{min-width:0;flex:1;padding:0 10px;font-size:14px}
   .quiz-card{padding:20px 17px;min-height:0}
   .q-opts{grid-template-columns:1fr;gap:8px}
   .q-opt{padding:12px 14px;font-size:14px}

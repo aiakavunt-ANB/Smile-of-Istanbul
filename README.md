@@ -11,6 +11,7 @@ assets/css/style.css    — barcha dizayn (glass, animatsiyalar, responsive, RTL
 assets/js/i18n.js       — 4 tilga tarjimalar (ru / tr / ar / uz)
 assets/js/app.js        — til almashtirish, accordion, menyu, scroll animatsiya
 assets/js/quiz.js       — 15 savolli onlayn test (4 tilda, savollar + ball tizimi)
+assets/js/cases.js      — “Oldin va keyin” karuseli (snap scroll, strelka, nuqtalar)
 assets/img/             — logo tishi (logo-tooth.png), hero tish + 4 ta jarayon rasmi
 server.js               — lokal test serveri (ixtiyoriy)
 .claude/launch.json     — preview sozlamasi
@@ -40,17 +41,20 @@ Keyin brauzerda: http://localhost:5173
    Tor ekranlarda banner kesilib ketmasligi uchun fon CSS gradient bilan
    qayta chiziladi va tish alohida shaffof PNG (`hero-tooth.png`) sifatida
    sarlavha tepasida ko'rsatiladi.
-3. **Onlayn test** — 15 ta savol, hero'dan keyingi birinchi blok.
+3. **Oldin va keyin** — yonga suriladigan karusel: oqartirish, plomba,
+   implantatsiya, vinir/koronka. Markazdagi karta kattalashadi, yon kartalar
+   xiralashadi. Batafsil: pastdagi “Oldin va keyin” bo'limi.
+4. **Onlayn test** — 15 ta savol, karuseldan keyin.
    Bemor qabulga nima bilan kelayotganini oldindan aniqlaydi va natijani
    WhatsApp orqali yuboradi. Batafsil: pastdagi “Onlayn test” bo'limi.
-4. **Klinika haqida**
-5. **Xizmatlar** — 6 ta asosiy yo'nalish
-6. **Texnologiya** — 4 bosqichli raqamli jarayon, haqiqiy fotosuratlar bilan
-7. **Narxlar** — 6 kategoriyali accordion (bosilganda ochiladi/yopiladi)
-8. **Nega biz**
-9. **Manzillar** — 2 ta filial, Google Maps havolalari
-10. **Qabulga yozilish** — WhatsApp va telefon
-11. **Footer** + suzuvchi WhatsApp tugmasi
+5. **Klinika haqida**
+6. **Xizmatlar** — 6 ta asosiy yo'nalish
+7. **Texnologiya** — 4 bosqichli raqamli jarayon, haqiqiy fotosuratlar bilan
+8. **Narxlar** — 6 kategoriyali accordion (bosilganda ochiladi/yopiladi)
+9. **Nega biz**
+10. **Manzillar** — 2 ta filial, Google Maps havolalari
+11. **Qabulga yozilish** — WhatsApp va telefon
+12. **Footer** + suzuvchi WhatsApp tugmasi
 
 ## ⚠️ Rasmlar haqida — MUHIM
 
@@ -156,6 +160,37 @@ esa bir marta o'lchanadi. O'lchangan natija: ~60 FPS, uzun kadr yo'q.
 
 > **Eslatma:** Arab tili uchun BAA (🇦🇪) bayrog'i ishlatilgan. Agar Saudiya
 > bayrog'i kerak bo'lsa, `index.html` ichidagi `#fl-ar` symbol'ini almashtiring.
+
+## Oldin va keyin (karusel)
+
+Fayllar: `assets/js/cases.js` + `assets/img/case-*.svg`.
+Joyi: hero va statistikadan keyin, **onlayn testdan oldin**.
+
+4 ta karta: oqartirish, plomba, implantatsiya, vinir/koronka. Har bir kartada
+chap tomonda “oldin”, o‘ng tomonda “keyin” holati va o‘rtada oltin ajratgich.
+
+- Scroll **snap** bilan: barmoq bilan surganda karta aniq markazga tushadi.
+- Markazdagi karta to‘liq ko‘rinadi, yon kartalar kichrayib xiralashadi.
+- Strelkalar va nuqtalar — pastdagi tugmalar qatorida; nomi avtomatik yangilanadi.
+- Faol karta **geometriya bo‘yicha** aniqlanadi (`scrollLeft` emas), shuning uchun
+  arabcha RTL rejimida ham alohida kod kerak emas; rasm RTL da ko‘zgu qilinadi,
+  “oldin” o‘ng tomonga o‘tadi.
+
+### ⚠️ Rasmlarni almashtirish
+
+Hozirgi rasmlar — **qo‘lda chizilgan SVG illyustratsiya**, haqiqiy bemor suratlari
+emas, va kartada bu haqda ogohlantirish yozuvi bor (`case.note`).
+
+Haqiqiy “before/after” suratlarini qo‘yishdan oldin:
+
+1. Bemordan **yozma rozilik** oling (Turkiya va Yevropada bu majburiy).
+2. Yuzni to‘liq ko‘rsatmang — faqat tish sohasi.
+3. Turkiyada tibbiy reklamada “before/after” ko‘rsatishga cheklov bor —
+   avval huquqshunos bilan maslahatlashing.
+
+Almashtirish oson: `assets/img/case-*.svg` o‘rniga `.jpg` qo‘ying va
+`index.html` dagi `<img src="...">` ni yangilang. Karta `800x520` (≈3:2)
+nisbatini kutadi.
 
 ## Onlayn test (15 savol)
 

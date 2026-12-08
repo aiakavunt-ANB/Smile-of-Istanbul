@@ -52,6 +52,7 @@
     });
 
     if (window.SOI_QUIZ) window.SOI_QUIZ(lang);
+    if (window.SOI_CASES) window.SOI_CASES();
 
     store(STORE_KEY, lang);
   }
